@@ -1,6 +1,6 @@
-Hello!! I'm Nikole Dixon. I am currently a student with Bellevue College. I am working on a few different degrees and certificates. I would like to become a full stack software development engineer. 
+Hello!! I'm Nikole Dixon. I am currently a student with Bellevue College. I am working on a few different degrees and certificates. I recently finished my Associates degree in Software Development and my Web Development Certificate. I'm continuing to work on the Batchlors and a Python certificate. I would like to become a full stack software development engineer. 
 <br><br>
-I am passionate about creating!! I need to create something every day. This could be physical such as painting or in the digital world creating a presentation or an application. 
+I am passionate about creating!! I need to create something every day. This could be physical such as painting or in the digital world creating a presentation or an application.
 <br><br>
 **"We define the lines that we color within."**
 <br><br>
